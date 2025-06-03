@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/db79f1a0-4cf6-4968-8cd5-85b22145945c)
+![image](https://github.com/user-attachments/assets/db6997bb-2d1b-4a03-8390-edcf725a667b)
 
 A reliable drink dispenser is more than a convenience it’s a necessity. It helps streamline service, reduce waste, and maintain cleanliness during peak hours. With numerous options available, selecting a unit that combines durability with safety can make all the difference. Whether you’re outfitting a café or a large-scale food operation, it pays to invest in a trusted [drink dispenser NZ](https://www.fedproducts.co.nz/catering-equipment/beverage-and-drink-equipment/cold-drink-dispenser) suppliers often recommend.
 
@@ -10,7 +10,7 @@ Durability begins with the materials used in construction. High-grade stainless 
 
 It’s equally important that joints, seams, and internal components are tightly secured and designed for repeated operation. A solid base and well-fitted components reduce the risk of leaks, cracking, or warping over time.
 
-Reliable Temperature Control
+## Reliable Temperature Control
 
 For drink dispensers that serve hot or cold beverages, consistent temperature control is essential. Temperature fluctuations can not only compromise the taste but may also encourage bacterial growth. A safe dispenser includes well-insulated tanks and efficient heating or cooling systems that maintain a stable range.
 
