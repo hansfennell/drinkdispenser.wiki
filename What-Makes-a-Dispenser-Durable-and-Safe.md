@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/db6997bb-2d1b-4a03-8390-edcf725a667b)
+![image](https://github.com/user-attachments/assets/bc90f48b-3786-46e4-ba0b-53636d26945f)
 
 A reliable drink dispenser is more than a convenience it’s a necessity. It helps streamline service, reduce waste, and maintain cleanliness during peak hours. With numerous options available, selecting a unit that combines durability with safety can make all the difference. Whether you’re outfitting a café or a large-scale food operation, it pays to invest in a trusted [drink dispenser NZ](https://www.fedproducts.co.nz/catering-equipment/beverage-and-drink-equipment/cold-drink-dispenser) suppliers often recommend.
 
